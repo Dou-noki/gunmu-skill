@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><kbd>License · MIT</kbd></a> &nbsp;
-  <a href="SKILL.md"><kbd>Claude Code · Skill</kbd></a>
+  <a href="LICENSE"><kbd>🟨 License · MIT</kbd></a> &nbsp;
+  <a href="SKILL.md"><kbd>🟪 Claude Code · Skill</kbd></a>
 </p>
 
 <p align="center">
-  <a href="SKILL.md"><kbd>Package Size · 0 B</kbd></a> &nbsp;
-  README &nbsp;<a href="README.md">中文</a> | <a href="README.en.md">English</a>
+  <a href="SKILL.md"><kbd>🟩 Package Size · 0 B</kbd></a>
+  <kbd>🟢 README · <a href="README.md">中文</a> | <a href="README.en.md">English</a></kbd>
 </p>
 
 ```console
