@@ -11,9 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="README.md"><img src="assets/badges.png" alt="License MIT · Claude Code Skill · Package Size 0 B · README 中文 | English" width="86%"></a>
+  <a href="LICENSE"><kbd>License · MIT</kbd></a> &nbsp;
+  <a href="SKILL.md"><kbd>Claude Code · Skill</kbd></a>
 </p>
 
 <p align="center">
-  <a href="SKILL.md"><img src="assets/install.png" alt="Check installation environment. Skill not found. Installation successful." width="100%"></a>
+  <a href="SKILL.md"><kbd>Package Size · 0 B</kbd></a> &nbsp;
+  README &nbsp;<a href="README.md">中文</a> | <a href="README.en.md">English</a>
 </p>
+
+```console
+$ Check installation environment
+gunmu.skill not found
+✓ Installation successful
+```
